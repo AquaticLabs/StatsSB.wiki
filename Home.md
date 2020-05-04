@@ -5,8 +5,12 @@ This wiki gives you information on how to use StatsSB and StatsSBPremium to thei
 
 ### Setup
 
-* Commands
+* [Commands](https://github.com/Snow-Developer/StatsSB/wiki/Commands)
 * Permissions
 * Placeholders
 * FAQ
 * DEV
+
+
+
+[]
