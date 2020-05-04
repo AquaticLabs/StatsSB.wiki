@@ -4,7 +4,7 @@
 
 **Setup**
 
-- [Getting Started]
+- [Getting Started](https://github.com/Snow-Developer/StatsSB/wiki/Getting_Started)
 
 **Other**
 
