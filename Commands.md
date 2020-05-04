@@ -11,7 +11,11 @@ This page shows all commands, including with a detailed description of what ever
 - [/Stats](#stats)
 - [/Togglescoreboard](#togglescoreboard)
 - [/Leaderboard](#leaderboard)
-- [/Dleaderboard](#dleaderboard)
+- [/Dleaderboard](#dleaderboard)<br/>
+
+**Premium Only**
+- [/CombatTags](#combattags)
+
 
 ---
 #### `/StatsSB`
@@ -19,36 +23,78 @@ This page shows all commands, including with a detailed description of what ever
 Main plugin command.
 
 **Arguments:** <br/>
-- `<reload>`
-- `<set>`
-- `<add>`
-- `<remove>`<br/><br/>
+- `<none>` - shows help message
+- `<reload>`<br/><br/> - reloads the configurations.
+
+**Stats Modifying Args:**<br/>
+- `<set> <name> <kills|deaths> <amount>` - sets the players stat type to <amount>.
+- `<add> <name> <kills|deaths> <amount>` - adds <amount> to players stat type. 
+- `<remove> <name> <kills|deaths> <amount>` - removes <amount> to players stat type. 
+<br/><br/>
 **Lite Only**
-- `<createdisplay>`
-- `<deletedisplay>`<br/><br/>
+- `<createdisplay> <name> <kill|death>` - creates a hologram with the name <name>
+- `<deletedisplay> <name> <kill|death>` - deletes a hologram with the name <name>
+<br/><br/>
 **Premium Only**
 - `<hologram>`
-  - `create`
-  - `delete`
+  - `create <name> <kill|death|mob>`
+  - `delete <name> <kill|death|mob>`
+
+**Permission:** <br/>
+- `statssb.reload` - permission reload permission
+- `statssb.admin` - permission for all modify stats commands hologram commands.
+
+**Examples:** <br/>
+```
+/statssb set extremesnow kills 5
+/statssb createdisplay SpawnKillsBoard kill
+```
 
 ---
-#### `/Stats`
+#### `/Stats`<br/>
 **Description:** <br/>
-Main plugin command.
+Show's your or another players stats.
 
+**Arguments:** <br/>
+- `<player>` - Optional
+
+**Permission:** <br/>
+- `statssb.stats` - You can enable this permission in the config.
 ---
 #### `/ToggleScoreboard`
 **Description:** <br/>
-Main plugin command.
+Toggle's the players scoreboard
 
+**Permission:** <br/>
+- `statssb.togglescoreboard` - You can enable this permission in the config.
 ---
 #### `/Leaderboard`
 **Description:** <br/>
-Main plugin command.
+Display's the kill leaderboard to the player in chat.
+
+**Alias:** <br/>
+- `/lb`
 
 ---
 #### `/Dleaderboard`
 **Description:** <br/>
-Main plugin command.
+Display's the death leaderboard to the player in chat.
 
+**Alias:** <br/>
+- `/dlb`
+
+---
+#### `/CombatTags`
+**Description:** <br/>
+Lock players into combat on damage for <x> amount of time. <br/>
+*Premium plugin feature.*
+
+**Arguments:** <br/>
+- `<none>` - shows help message
+- `<add> <player>` - "tag" a player in combat through command.
+- `<remove> <player>` - remove a players "tag" shows help message
+
+**Permission:** <br/>
+- `statssb.combattags` - Access to add/remove players.
+- `statssb.admin` - Access to add/remove players.
 ---
