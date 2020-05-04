@@ -4,10 +4,8 @@ This page is here to help you install and configure the plugin.
 ---
 
 - [Requirements](#requirements)
-- [/Stats](#stats)
-- [/Togglescoreboard](#togglescoreboard)
-- [/Leaderboard](#leaderboard)
-- [/Dleaderboard](#dleaderboard)<br/>
+- [Installation](#installation)
+- [Config](#config)
 
 ---
 
