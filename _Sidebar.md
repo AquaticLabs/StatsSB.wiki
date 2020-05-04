@@ -10,9 +10,9 @@
 
 - [Commands](https://github.com/Snow-Developer/StatsSB/wiki/Commands)
 - [Permissions](https://github.com/Snow-Developer/StatsSB/wiki/Permissions)
-- [Placeholders]
-- [FAQ]
+- [Placeholders](https://github.com/Snow-Developer/StatsSB/wiki/Placeholders)
+- [FAQ](https://github.com/Snow-Developer/StatsSB/wiki/faq)
 
 **Developer API**
 
-- [Using the API]
+- [Using the API](https://github.com/Snow-Developer/StatsSB/wiki/using-the-api)
