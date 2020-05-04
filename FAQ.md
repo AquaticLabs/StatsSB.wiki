@@ -22,7 +22,7 @@ Check out [Permissions](https://github.com/Snow-Developer/StatsSB/wiki/Permissio
 
 ## Can I use this plugins placeholders in another plugin?
 
-Yes but only in the Premium version of the plugin. You can find the placeholders [here](https://github.com/Snow-Developer/StatsSB/wiki/Placeholders).
+Yes but only in the Premium version of the plugin. You can find the placeholders [here](https://github.com/Snow-Developer/StatsSB/wiki/Placeholders#placeholderapi).
 
 ## Can I Edit the default messages?
 
