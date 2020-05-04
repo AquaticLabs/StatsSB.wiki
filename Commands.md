@@ -33,12 +33,12 @@ Main plugin command.
 <br/><br/>
 **Lite Only**
 - `<createdisplay> <name> <kill|death>` - creates a hologram with the name <name>
-- `<deletedisplay> <name> <kill|death>` - deletes a hologram with the name <name>
+- `<deletedisplay> <name>` - deletes a hologram with the name <name>
 <br/><br/>
 **Premium Only**
 - `<hologram>`
-  - `create <name> <kill|death|mob>`
-  - `delete <name> <kill|death|mob>`
+  - `create <name> <kill|death|mob>` - creates a hologram with the name <name>
+  - `delete <name>` - deletes a hologram with the name <name>
 
 **Permission:** <br/>
 - `statssb.reload` - permission reload permission
