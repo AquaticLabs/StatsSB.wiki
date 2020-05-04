@@ -34,6 +34,7 @@ This page shows all Placeholders
 --- 
 
 ### PlaceholderAPI Placeholders
+Only works with Premium Version.
 
 ---
 
