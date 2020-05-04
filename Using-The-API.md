@@ -8,7 +8,7 @@ First off, You **need** the premium version to use the API.
 
 
 **Eclipse**
-1. Rightclick your project and choose **Properties **-> **Java Build Path**.
+1. Rightclick your project and choose **Properties** -> **Java Build Path**.
 2. Click on **Add external jar** and add the StatsSB.jar to your project.
 
 **IntelliJ**
