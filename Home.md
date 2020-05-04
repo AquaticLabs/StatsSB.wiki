@@ -5,7 +5,7 @@ This wiki gives you information on how to use StatsSB and StatsSBPremium to thei
 
 ---
 ### Setup
-- [Getting Started]
+- [Getting Started](https://github.com/Snow-Developer/StatsSB/wiki/Getting-Started)
 ---
 ### Other
 * [Commands](https://github.com/Snow-Developer/StatsSB/wiki/Commands)
