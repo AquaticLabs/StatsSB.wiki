@@ -10,6 +10,7 @@ This page shows all Placeholders
 | %deaths%               	|        -                 	| Player deaths                             	|
 | %kd%                   	|        -                 	| Player KD                                 	|
 | %streak%               	|        -                 	| Player Streak                             	|
+| %money%               	|        -                 	| Player Economy Balance                       	|
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %user%                 	| StatsCommand.message     	| Player name                               	|
 | %rank%                 	|        -                 	| Kills Leaderboard Rank                    	|
