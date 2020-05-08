@@ -43,6 +43,7 @@ Only works with Premium Version.
 |-------------------------	|-------------------------------	|
 | %statssb_kills%         	| Returns Players Kills         	|
 | %statssb_deaths%        	| Returns Players Deaths        	|
+| %statssb_kd%          	| Returns Players KD            	|
 | %statssb_streak%        	| Returns Players Streak        	|
 | %statssb_kills_rank%    	| Returns Players Kills Rank    	|
 | %statssb_deaths_rank%   	| Returns Players Deaths Rank   	|
