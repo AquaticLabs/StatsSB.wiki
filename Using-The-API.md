@@ -89,7 +89,7 @@ NOTICE: If you use "simulateKill()" IT WILL ALSO SIMULATE A DEATH FOR THE VICTIM
         return StatsSBAPI.simulateKill(victim, attacker);
     }
     public int addStatsSBDeath(Player victim) {
-        return StatsSBAPI.simulateDeath(victim, attacker);
+        return StatsSBAPI.simulateDeath(victim);
     }
 ```
 
