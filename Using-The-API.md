@@ -75,12 +75,24 @@ I also added the Raw PlayerData Object that you can use to get a few extra stats
     public int getStatsSBPlayerRank(Player player) {
         return StatsSBAPI.getPlayerData(player).getKillsRank();
     }
-
+    // Example use of the PlayerData object
     public int getMobKillsAndPlayerKills(Player player) {
         SBPlayer sbPlayer = StatsSBAPI.getPlayerData(player);
         return sbPlayer.getAllMobKills() + sbPlayer.getKills();
     }
 ```
+There is now also a way to "Simulate" a Kill/Death
+NOTICE: If you use "simulateKill()" IT WILL ALSO SIMULATE A DEATH FOR THE VICTIM
+
+```java
+    public int addStatsSBKill(Player victim, Player attacker) {
+        return StatsSBAPI.simulateKill(victim, attacker);
+    }
+    public int addStatsSBDeath(Player victim) {
+        return StatsSBAPI.simulateDeath(victim, attacker);
+    }
+```
+
 
 **API Use Example:**
 ```java
