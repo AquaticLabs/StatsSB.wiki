@@ -93,6 +93,19 @@ NOTICE: If you use "simulateKill()" IT WILL ALSO SIMULATE A DEATH FOR THE VICTIM
     }
 ```
 
+There is also some Events you can use.
+```java
+    @EventHandler
+    public void onEnterCombat(PlayerEnteredCombatEvent event) {
+        // Do stuff here
+    }
+    @EventHandler
+    public void onLeaveCombat(PlayerLeftCombatEvent event) {
+        // Do stuff here
+    }
+
+```
+
 
 **API Use Example:**
 ```java
