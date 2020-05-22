@@ -10,7 +10,11 @@ This page shows all Placeholders
 | %deaths%               	|        -                 	| Player deaths                             	|
 | %kd%                   	|        -                 	| Player KD                                 	|
 | %streak%               	|        -                 	| Player Streak                             	|
+| %passive-mob-kills%          	|        -                 	| Player Passive Mob Kills                     	|
+| %hostile-mob-kills%          	|        -                 	| Player Hostile Mob Kills                     	|
+| %all-mob-kills%          	|        -                 	| Player All Mob Kills                     	|
 | %money%               	|        -                 	| Player Economy Balance                       	|
+
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %user%                 	| StatsCommand.message     	| Player name                               	|
 | %rank%                 	|        -                 	| Kills Leaderboard Rank                    	|
@@ -20,6 +24,7 @@ This page shows all Placeholders
 | %streak%               	|        -                 	| Player Streak                             	|
 | %passive-mob-kills%    	|        -                 	| Passive Mob kills                         	|
 | %hostile-mob-kills%    	|        -                 	| Hostile Mob kills                         	|
+| %all-mob-kills%          	|        -                 	| Player All Mob Kills                     	|
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %rank%                 	| Leaderboard.playerFormat 	| Leaderboard rank                          	|
 | %player%               	|        -                 	| Player name                               	|
