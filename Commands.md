@@ -75,6 +75,8 @@ Display's the kill leaderboard to the player in chat.
 **Alias:** <br/>
 - `/lb`
 
+**Permission:** <br/>
+- `statssb.leaderboard`
 ---
 #### `/Dleaderboard`
 **Description:** <br/>
@@ -83,6 +85,8 @@ Display's the death leaderboard to the player in chat.
 **Alias:** <br/>
 - `/dlb`
 
+**Permission:** <br/>
+- `statssb.dleaderboard`
 ---
 #### `/CombatTags`
 **Description:** <br/>
