@@ -13,6 +13,9 @@ This page shows all permissions.
 | /statssb createdisplay\|deletedisplay 	| statssb.admin                                    	|
 | /statssb hologram                     	| statssb.admin                                    	|
 |                                       	|                                                  	|
+| /leaderboard                                  | statssb.leaderboard                                   |
+| /dleaderboard                                 | statssb.dleaderboard                                  |
+|                                       	|                                                  	|
 | /togglescoreboard                     	| statssb.togglescoreboard                         	|
 |                                       	|                                                  	|
 | /combattags                           	| n/a                                              	|
