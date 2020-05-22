@@ -16,6 +16,10 @@ Scoreboard:
 
 Check out [Commands](https://github.com/Snow-Developer/StatsSB/wiki/Commands).
 
+## How do I use the Holograms? It keeps saying I need "Holographic Displays"
+
+You need the "Holographic Displays" Plugin that you can find [Here](https://dev.bukkit.org/projects/holographic-displays)
+
 ## What are the permissions?
 
 Check out [Permissions](https://github.com/Snow-Developer/StatsSB/wiki/Permissions).
