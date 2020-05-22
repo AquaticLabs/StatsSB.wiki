@@ -14,7 +14,6 @@ This page shows all Placeholders
 | %hostile-mob-kills%          	|        -                 	| Player Hostile Mob Kills                     	|
 | %all-mob-kills%          	|        -                 	| Player All Mob Kills                     	|
 | %money%               	|        -                 	| Player Economy Balance                       	|
-
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %user%                 	| StatsCommand.message     	| Player name                               	|
 | %rank%                 	|        -                 	| Kills Leaderboard Rank                    	|
