@@ -11,7 +11,8 @@ This page shows all commands, including with a detailed description of what ever
 - [/Stats](#stats)
 - [/Togglescoreboard](#togglescoreboard)
 - [/Leaderboard](#leaderboard)
-- [/Dleaderboard](#dleaderboard)<br/>
+- [/DLeaderboard](#dleaderboard)
+- [/MobLeaderboard](#mobleaderboard)<br/>
 
 **Premium Only**
 - [/CombatTags](#combattags)
@@ -78,7 +79,7 @@ Display's the kill leaderboard to the player in chat.
 **Permission:** <br/>
 - `statssb.leaderboard`
 ---
-#### `/Dleaderboard`
+#### `/DLeaderboard`
 **Description:** <br/>
 Display's the death leaderboard to the player in chat.
 
@@ -87,6 +88,16 @@ Display's the death leaderboard to the player in chat.
 
 **Permission:** <br/>
 - `statssb.dleaderboard`
+---
+#### `/MobLeaderboard`
+**Description:** <br/>
+Display's the mob kills leaderboard to the player in chat.
+
+**Alias:** <br/>
+- `/mlb`
+
+**Permission:** <br/>
+- `statssb.mobleaderboard`
 ---
 #### `/CombatTags`
 **Description:** <br/>
