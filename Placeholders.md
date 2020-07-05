@@ -43,12 +43,13 @@ Only works with Premium Version.
 
 ---
 
-| Placeholder             	| What it does                  	|
-|-------------------------	|-------------------------------	|
-| %statssb_kills%         	| Returns Players Kills         	|
-| %statssb_deaths%        	| Returns Players Deaths        	|
-| %statssb_kd%          	| Returns Players KD            	|
-| %statssb_streak%        	| Returns Players Streak        	|
-| %statssb_kills_rank%    	| Returns Players Kills Rank    	|
-| %statssb_deaths_rank%   	| Returns Players Deaths Rank   	|
-| %statssb_all_mob_kills% 	| Returns All Players Mob Kills 	|
+| Placeholder             	| What it does                  	           |
+|-------------------------	|-------------------------------	           |
+| %statssb_kills%         	| Returns Players Kills         	           |
+| %statssb_deaths%        	| Returns Players Deaths        	           |
+| %statssb_kd%          	| Returns Players KD            	           |
+| %statssb_streak%        	| Returns Players Streak        	           |
+| %statssb_kills_rank%    	| Returns Players Kills Rank    	           |
+| %statssb_deaths_rank%   	| Returns Players Deaths Rank   	           |
+| %statssb_all_mob_kills% 	| Returns All Players Mob Kills 	           |
+| %statssb_total_rank%  	| Displays players rank out of playerset ex: 3 / 50|
