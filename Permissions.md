@@ -15,6 +15,7 @@ This page shows all permissions.
 |                                       	|                                                  	|
 | /leaderboard                                  | statssb.leaderboard                                   |
 | /dleaderboard                                 | statssb.dleaderboard                                  |
+| /mobleaderboard                               | statssb.mobleaderboard                                |
 |                                       	|                                                  	|
 | /togglescoreboard                     	| statssb.togglescoreboard                         	|
 |                                       	|                                                  	|
