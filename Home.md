@@ -1,4 +1,4 @@
-![](https://i.imgur.com/X9kWVBW.png)
+![](https://i.imgur.com/Gilb5Vi.png)
 
 
 This wiki gives you information on how to use StatsSB and StatsSBPremium to their fullest. 
