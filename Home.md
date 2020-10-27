@@ -19,7 +19,7 @@ This wiki gives you information on how to use StatsSB and StatsSBPremium to thei
 [Discord](https://discord.gg/VTDvpud)   -   [Spigot Page Lite](https://www.spigotmc.org/resources/stats-scoreboard.43424/)   -   [Spigot Page Premium](https://www.spigotmc.org/resources/statssb-premium.77081/)
 
 
-Note:
-You may not resell the plugin.
-You may not decompile the plugin.
-Premium Version is non refundable.
+* Note:
+* You may not resell the plugin.
+* You may not decompile the plugin.
+* Premium Version is non refundable.
