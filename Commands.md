@@ -40,6 +40,7 @@ Main plugin command.
 - `<hologram>`
   - `create <name> <kill|death|mob>` - creates a hologram with the name <name>
   - `delete <name>` - deletes a hologram with the name <name>
+  - `purge <type>` - removes all stats of type.
 
 **Permission:** <br/>
 - `statssb.reload` - permission reload permission
