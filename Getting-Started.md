@@ -13,7 +13,7 @@ This page is here to help you install and configure the plugin.
 StatsSB and StatsSBPremium runs on the Java edition of Minecraft for servers.
 
 **Tested Versions and Types**
-- 1.8 -> 1.15.2
+- 1.8 -> 1.16.4
 - Spigot, Paper
 
 This plugin does not require any plugins to run, but can be expanded upon with some plugins.
