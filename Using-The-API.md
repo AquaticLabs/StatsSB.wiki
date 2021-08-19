@@ -41,11 +41,7 @@ This is an example for if your plugin depends on StatsSB.
     public void onEnable() {
 
         if (Bukkit.getPluginManager().getPlugin("StatsSB") != null) {
-            /*
-             * We register the EventListeners here, when StatsSB is installed.
-             * Since all events are in the main class (this class), we simply use "this"
-             */
-            Bukkit.getPluginManager().registerEvents(this, this);
+            // StatsSB is on the server! Now you can do stuff with it!
         } else {
             throw new RuntimeException("Could not find StatsSB!! Plugin can not work without it!");
         }
