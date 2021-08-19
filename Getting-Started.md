@@ -62,6 +62,7 @@ MainOptions:
   KillStreaks:
     enabled: true
 
+# Premium Only
 # Combat Tags, Place fighting players into a state that locks the players from escaping from the aggressor.
 CombatTags:
   enabled: false
@@ -124,6 +125,7 @@ Leaderboard:
   - " "
   - "&8   &l&m                              "
 
+# Premium Only
 # Could Result in slower load speeds.
 MobTracking:
   enabled: false
@@ -142,11 +144,14 @@ database:
   password: "1234"
   bungee: false
 
+
 #Hologram Settings
 Holograms:
   number-of-players-to-show: 10
   killsTitle: "&e&lKills Leaderboard"
   deathsTitle: "&e&lDeaths Leaderboard"
+
+# Premium Only
   killStreakTitle: "&e&lKill Streak Leaderboard"
   mobKillsTitle: "&e&lAll Mob Kills Leaderboard"
   passiveKillsTitle: "&e&lPassive Mob Kills Leaderboard"
@@ -155,6 +160,7 @@ Holograms:
   arrowsHitTitle: "&e&lArrows Hit Leaderboard"
   damageDealtTitle: "&e&lDamage Dealt Leaderboard"
   damageTakenTitle: "&e&lDamage Taken Leaderboard"
+
   playerFormat: "&7  #&f%rank% &3%player% &f- &7%amount%"
 
 ```
