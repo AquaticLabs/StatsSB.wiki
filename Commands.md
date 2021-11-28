@@ -23,7 +23,7 @@ Main plugin command.
 
 **Arguments:** <br/>
 - `<none>/help` - shows help message
-- `<reload>`<br/><br/> - reloads the configurations.
+- `<reload>` - reloads the configurations.
 
 **Stats Modifying Args:**<br/>
 - `<set> <name> <kills|deaths> <amount>` - sets the players stat type to <amount>.
