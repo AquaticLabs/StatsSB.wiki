@@ -24,32 +24,31 @@ This page shows all commands, including with a detailed description of what ever
 Main plugin command.
 
 **Arguments:** <br/>
-- `<none>` - shows help message
+- `<none>/help` - shows help message
 - `<reload>`<br/><br/> - reloads the configurations.
 
 **Stats Modifying Args:**<br/>
 - `<set> <name> <kills|deaths> <amount>` - sets the players stat type to <amount>.
 - `<add> <name> <kills|deaths> <amount>` - adds <amount> to players stat type. 
 - `<remove> <name> <kills|deaths> <amount>` - removes <amount> to players stat type. 
-<br/><br/>
-**Lite Only**
-- `<createdisplay> <name> <kill|death>` - creates a hologram with the name <name>
-- `<deletedisplay> <name>` - deletes a hologram with the name <name>
-<br/><br/>
-**Premium Only**
 - `<hologram>`
   - `create <name> <kill|death|mob>` - creates a hologram with the name <name>
   - `delete <name>` - deletes a hologram with the name <name>
-  - `purge <type>` - removes all stats of type.
+<br/><br/>
+
+<br/><br/>
+**Premium Only**
+- `<purge> <type>` - removes all stats of type.
+- `<pull> <player> <type>` - Pulls Stats from the server files into the plugin.
 
 **Permission:** <br/>
-- `statssb.reload` - permission reload permission
-- `statssb.admin` - permission for all modify stats commands hologram commands.
+- `statssb.admin.reload` - reload permission
+- `statssb.admin` - permission for all statssb commands
 
 **Examples:** <br/>
 ```
 /statssb set extremesnow kills 5
-/statssb createdisplay SpawnKillsBoard kill
+/statssb hologram create SpawnKillsBoard kill
 ```
 
 ---
