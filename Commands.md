@@ -11,8 +11,6 @@ This page shows all commands, including with a detailed description of what ever
 - [/Stats](#stats)
 - [/Togglescoreboard](#togglescoreboard)
 - [/Leaderboard](#leaderboard)
-- [/DLeaderboard](#dleaderboard)
-- [/MobLeaderboard](#mobleaderboard)<br/>
 
 **Premium Only**
 - [/CombatTags](#combattags)
@@ -69,35 +67,21 @@ Toggle's the players scoreboard
 **Permission:** <br/>
 - `statssb.togglescoreboard` - You can enable this permission in the config.
 ---
-#### `/Leaderboard`
+#### `/Leaderboard (StatType)`
 **Description:** <br/>
-Display's the kill leaderboard to the player in chat.
+Display's a stat leaderboard to the player in chat.
+Default board is Kill, you can specify the leaderboard type with the second (optional)arg.
+
+
 
 **Alias:** <br/>
 - `/lb`
 
 **Permission:** <br/>
-- `statssb.leaderboard`
----
-#### `/DLeaderboard`
-**Description:** <br/>
-Display's the death leaderboard to the player in chat.
+- `statssb.leaderboard` - Master permission, Gives access to view all the boards. 
+- `statssb.leaderboard.<stattype>` - give access to a single board type
 
-**Alias:** <br/>
-- `/dlb`
 
-**Permission:** <br/>
-- `statssb.dleaderboard`
----
-#### `/MobLeaderboard`
-**Description:** <br/>
-Display's the mob kills leaderboard to the player in chat.
-
-**Alias:** <br/>
-- `/mlb`
-
-**Permission:** <br/>
-- `statssb.mobleaderboard`
 ---
 #### `/CombatTags`
 **Description:** <br/>
@@ -111,5 +95,7 @@ Lock players into combat on damage for <x> amount of time. <br/>
 
 **Permission:** <br/>
 - `statssb.combattags` - Access to add/remove players.
-- `statssb.admin` - Access to add/remove players.
+- `statssb.combattags.add` - Access to add/remove players.
+- `statssb.combattags.remove` - Access to add/remove players.
+- `statssb.admin` - Access to all commands
 ---
