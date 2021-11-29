@@ -1,6 +1,7 @@
 This page shows all Placeholders
 ### Overview
 ---
+Note - The placeholders marked with ** only work with the premium version!
 
 | Placeholder            	| Section                  	| What it does                              	|
 |------------------------	|--------------------------	|-------------------------------------------	|
@@ -10,9 +11,9 @@ This page shows all Placeholders
 | %deaths%               	|        -                 	| Player deaths                             	|
 | %kd%                   	|        -                 	| Player KD                                 	|
 | %streak%               	|        -                 	| Player Streak                             	|
-| %passive-mob-kills%          	|        -                 	| Player Passive Mob Kills                     	|
-| %hostile-mob-kills%          	|        -                 	| Player Hostile Mob Kills                     	|
-| %all-mob-kills%          	|        -                 	| Player All Mob Kills                     	|
+| %passive_mob_kills%          	|        -                 	| Player Passive Mob Kills                     	|
+| %hostile_mob_kills%          	|        -                 	| Player Hostile Mob Kills                     	|
+| %all_mob_kills%          	|        -                 	| Player All Mob Kills                     	|
 | %money%               	|        -                 	| Player Economy Balance                       	|
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %user%                 	| StatsCommand.message     	| Player name                               	|
@@ -21,11 +22,22 @@ This page shows all Placeholders
 | %deaths%               	|        -                 	| Player deaths                             	|
 | %kd%                   	|        -                 	| Player KD                                 	|
 | %streak%               	|        -                 	| Player Streak                             	|
-| %passive-mob-kills%    	|        -                 	| Passive Mob kills                         	|
-| %hostile-mob-kills%    	|        -                 	| Hostile Mob kills                         	|
-| %all-mob-kills%          	|        -                 	| Player All Mob Kills                     	|
+| %passive_mob_kills% **    	|        -                 	| Passive Mob kills                         	|
+| %hostile_mob_kills% **   	|        -                 	| Hostile Mob kills                         	|
+| %all_mob_kills% **         	|        -                 	| Player All Mob Kills                     	|
+| %arrows_shot% **         	|        -                 	| Totals arrows shot by player                  |
+| %arrows_hit% **               |        -                 	| Totals arrows hit by player                   |
+| %damage_dealt% **             |        -                 	| Totals damage dealt by player                 |
+| %damage_taken% **             |        -                 	| Totals damage taken by player                 |
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %rank%                 	| Leaderboard.playerFormat 	| Leaderboard rank                          	|
+| %kills_rank%              	|        -                 	| Player rank in kill leaderboard              	|
+| %deaths_rank%            	|        -                 	| Player rank in death leaderboard              |
+| %mob_kill_rank% **            |        -                 	| Player rank in mob kill leaderboard           |
+| %arrows_shot_rank% **      	|        -                 	| Player rank in arrows shot leaderboard        |
+| %arrows_hit_rank% **       	|        -                 	| Player rank in arrows hit leaderboard         |
+| %damage_dealt_rank% **        |        -                 	| Player rank in damage dealt leaderboard       |
+| %damage_taken_rank% **       	|        -                 	| Player rank in damage taken leaderboard       |
 | %player%               	|        -                 	| Player name                               	|
 | %amount%               	|        -                 	| Amount of leaderboard (type)              	|
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
@@ -35,6 +47,11 @@ This page shows all Placeholders
 | %rank%                 	| Holograms.playerFormat   	| Leaderboard rank                          	|
 | %player%               	|        -                 	| Player name                               	|
 | %amount%               	|        -                 	| Amount of leaderboard (type)              	|
+| ---------------------  	| -----------------        	| ----------------------------------------- 	|
+| %last_hitter%                	| Combat Log             	| The last tagged player                      	|
+| %tag_time%               	|        -                 	| Time left in combat tag                    	|
+| %amount%               	|        -                 	| Amount of leaderboard (type)              	|
+
 
 --- 
 
