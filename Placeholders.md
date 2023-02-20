@@ -62,7 +62,7 @@ Only works with Premium Version.
 
 | Placeholder             	| What it does                  	           |
 |-------------------------	|-------------------------------	           |
-| %statssb_leaderboard_(type)_(rank)_(name/amount)%         	| Returns Players Kills         	           |
+| %statssb_leaderboard_(type)_(rank)_(name/amount)%         	| Returns Players Kills         	           | ex: %statssb_leaderboard_kill_1_name% 
 | %statssb_kills%         	| Returns Players Kills         	           |
 | %statssb_deaths%        	| Returns Players Deaths        	           |
 | %statssb_kd%          	| Returns Players KD            	           |
