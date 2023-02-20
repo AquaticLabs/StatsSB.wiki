@@ -62,7 +62,7 @@ Only works with Premium Version.
 Special Leaderboard permissions are as followed:
 %statssb_leaderboard_(type)_(rank)_(name/amount)%  
 
-ex: %statssb_leaderboard_kill_1_name% and %statssb_leaderboard_kill_1_amount%  would be for example  (Notch 500)
+ex: `%statssb_leaderboard_kill_1_name%` and `%statssb_leaderboard_kill_1_amount%`  would be for example  (Notch 500)
 
 ---
 
