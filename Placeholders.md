@@ -33,7 +33,7 @@ Note - The placeholders marked with ** only work with the premium version!
 | %rank%                 	| Leaderboard.playerFormat 	| Leaderboard rank                          	|
 | %kills_rank%              	|        -                 	| Player rank in kill leaderboard              	|
 | %deaths_rank%            	|        -                 	| Player rank in death leaderboard              |
-| %mob_kill_rank% **            |        -                 	| Player rank in mob kill leaderboard           |
+| %all_mob_kills_rank% **       |        -                 	| Player rank in mob kill leaderboard           |
 | %arrows_shot_rank% **      	|        -                 	| Player rank in arrows shot leaderboard        |
 | %arrows_hit_rank% **       	|        -                 	| Player rank in arrows hit leaderboard         |
 | %damage_dealt_rank% **        |        -                 	| Player rank in damage dealt leaderboard       |
