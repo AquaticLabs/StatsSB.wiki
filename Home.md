@@ -7,6 +7,7 @@
 ## Other
 - [Commands](https://github.com/Snow-Developer/StatsSB/wiki/Commands)
 - [Permissions](https://github.com/Snow-Developer/StatsSB/wiki/Permissions)
+- [Scoreboards](https://github.com/Snow-Developer/StatsSB/wiki/Scoreboards)
 - [Placeholders](https://github.com/Snow-Developer/StatsSB/wiki/Placeholders)
 - [FAQ](https://github.com/Snow-Developer/StatsSB/wiki/faq)
 
