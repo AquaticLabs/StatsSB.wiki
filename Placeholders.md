@@ -14,7 +14,6 @@ Note - The placeholders marked with ** only work with the premium version!
 | %passive_mob_kills%          	|        -                 	| Player Passive Mob Kills                     	|
 | %hostile_mob_kills%          	|        -                 	| Player Hostile Mob Kills                     	|
 | %all_mob_kills%          	|        -                 	| Player All Mob Kills                     	|
-| %money%               	|        -                 	| Player Economy Balance                       	|
 | ---------------------  	| -----------------        	| ----------------------------------------- 	|
 | %user%                 	| StatsCommand.message     	| Player name                               	|
 | %rank%                 	|        -                 	| Kills Leaderboard Rank                    	|
