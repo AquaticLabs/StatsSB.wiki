@@ -1,5 +1,14 @@
 # Animations Configuration Documentation
 
+
+🔴IMPORTANT❗🔴
+🔴IMPORTANT❗🔴
+
+### This is outdated as of update 4.3 update coming shortly
+
+🔴IMPORTANT❗🔴
+🔴IMPORTANT❗🔴
+
 This is a YAML configuration file for animations in the context of a scoreboard, which is likely used in a Minecraft server. The purpose of this document is to explain how to configure the animations.
 
 ## Global configuration
