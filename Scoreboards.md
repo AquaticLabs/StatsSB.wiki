@@ -4,7 +4,7 @@
 🔴IMPORTANT❗🔴
 🔴IMPORTANT❗🔴
 
-### This is outdated as of update 4.3 update coming shortly
+### This is roughly outdated as of update 4.3, you may get some help from it, although an update will be coming shortly
 
 🔴IMPORTANT❗🔴
 🔴IMPORTANT❗🔴
