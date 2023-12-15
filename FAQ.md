@@ -2,15 +2,12 @@ Here are frequently asked questions about stuff related to StatsSB.
 
 ## I just added the plugin to my server and there's an error in the console.
 
-This is probably because my plugin detected you had Vault and tried to setup economy while you didn't have a plugin that handles economy (essentials, Iconomy, etc).
+Take a look at the error and 100% make sure its related to StatsSB, (it should say statssb somewhere in error block!)
+If you take a look at the error a bit, you may be able to find where it actually prints the error, likely is something is conflicting or 
+your server jar didn't unpack my plugin properly. I would suggest confirming all the files are properly filled & restart the server again. 
 
-You can fix this by disabling economy in config.
-```yaml
-Scoreboard:
-# Default is true
-  Economy:
-    enabled: false   
-```
+If you're still having issues join my discord [HERE](https://discord.gg/yGeucf7ACe) I should be able to sort out your problem quickly!
+
 
 ## Help I don't know what the commands are!
 
